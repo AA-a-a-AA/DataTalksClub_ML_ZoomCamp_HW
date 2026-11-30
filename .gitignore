@@ -15,3 +15,5 @@ wheels/
 *.csv
 *.tsv
 *.parquet
+zoomcamp/8-deep-learning/data.zip
+zoomcamp/8-deep-learning/data/*
